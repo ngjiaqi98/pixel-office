@@ -21,7 +21,7 @@ The Claude key must stay secret, so it goes into Supabase — never into index.h
 2. Add: Name `ANTHROPIC_API_KEY`, Value = your `sk-ant-...` key → **Save**.
 
 ## 4. Try it
-Drag the `office-57-ai` folder to Netlify, open the office, and type in chat:
+Upload the newest office folder, open the office, and type in chat:
 
     @ai tell me a joke
 
